@@ -1,1 +1,40 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: "Gilroy";
+  src: url("/fonts/Gilroy-Regular.woff2") format("woff2"),
+    url("/fonts/Gilroy-Regular.woff") format("woff");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Gilroy";
+  src: url("/fonts/Gilroy-Bold.woff2") format("woff2"),
+    url("/fonts/Gilroy-Bold.woff") format("woff");
+  font-weight: 700;
+}
+
+.homebg {
+  background-image: url('./images/image 1.svg');
+  height: 660px;
+  filter: brightness(0.5);
+}
+
+.kleinbg {
+  background-image: url('./images/Rhône.svg');
+  height: 307px;
+  background-repeat: no-repeat;
+  background-position: right;
+}
+
+.linear {
+  height: 631px;
+  width: 590px;
+  background-image:
+    linear-gradient(180deg, rgba(201, 59, 59, 0.3) 40%, rgba(0, 0, 0, 0.88) 100%),
+    url('./images/ANA.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 36px;
+}
